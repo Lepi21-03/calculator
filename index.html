@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>KALKULATOR</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="calculator-container">
+        <h1>Kalkulator Sederhana</h1>
+        <input type="text" id="inputA" placeholder="Angka Pertama">
+        <input type="text" id="inputB" placeholder="Angka Kedua">
+
+        <div class="button-group">
+            <button onclick="calculator('tambah')">Tambah (+)</button>
+            <button onclick="calculator('kurang')">Kurang (-)</button>
+            <button onclick="calculator('kali')">Kali (×)</button>
+            <button onclick="calculator('bagi')">Bagi (÷)</button>
+        </div>
+
+        <p id="hasil">Hasil: -</p>
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>
